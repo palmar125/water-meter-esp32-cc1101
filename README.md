@@ -64,10 +64,14 @@ logger:
 api:
   encryption:
     key: "xxx"
+    #better way below
+    #key: !secret esp-water-meter_api_key
 
 ota:
   - platform: esphome
     password: "xxx"
+    #after first run change to:
+    #encryption:
 
 wifi:
   ssid: !secret wifi_ssid
@@ -77,6 +81,8 @@ wifi:
   ap:
     ssid: "${friendly_name}  Fallback Hotspot"
     password: "xxx"
+    #better way
+    #password: !secret esp-water-meter_ap
 
 captive_portal:
 
