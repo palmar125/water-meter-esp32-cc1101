@@ -11,7 +11,7 @@ Tested on:
 * ESP32, ESP-WROOM-32 38-pin, CP2102 USB-C
 * Radio module CC1101 RF 868 MHz + antena
 * Home Assistant 2026.5.1
-* ESPHome  2026.5.1
+* ESPHome  2026.12.2
 * SzczepanLeon/esphome-components for CC1101 5.1.6
 
 ## Pinout for CC1101 
